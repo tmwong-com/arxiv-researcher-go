@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/joho/godotenv v1.5.1
-	github.com/mmcdole/gofeed v1.6.0
+	github.com/mmcdole/gofeed v1.7.0
 	github.com/tmc/langchaingo v0.1.15
 )
 
